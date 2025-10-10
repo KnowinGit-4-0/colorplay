@@ -1,4 +1,4 @@
-# 🎨 ColorPlay
+# 🎨 ColorPlay - knowing git
 
 A beautiful showcase of 60 unique button components built with React and Tailwind CSS for the **KnowGit 4.0** event! This project demonstrates various styling techniques and serves as a playground for learning React component development and Git collaboration.
 
