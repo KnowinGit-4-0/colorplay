@@ -67,11 +67,8 @@ function App() {
     <div className="min-h-screen bg-gray-100 py-8">
       <div className="container mx-auto px-4">
         <h1 className="text-4xl font-bold text-center mb-8 text-gray-800">
-          ColorPlay - 60 Beautiful Buttons
+          ColorPlay 
         </h1>
-        <p className="text-center text-gray-600 mb-12 text-lg">
-          A showcase of 60 unique button designs using Tailwind CSS
-        </p>
         
         {/* Responsive grid layout for buttons */}
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
