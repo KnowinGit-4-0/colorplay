@@ -22,3 +22,6 @@ node_modules
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# GitHub API scripts with tokens
+create_issues.ps1
